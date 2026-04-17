@@ -5,10 +5,10 @@
 class Cheesecake(object): 
 
     def __init__(self):
-        self.goon = "goon"
+        self.cheesecake = "cheesecake"
     
     def __str__(self): 
-        print(f"Max is a {self.goon}")
+        print(f"I am a {self.cheesecake}")
 
 
 me: Cheesecake = Cheesecake()
